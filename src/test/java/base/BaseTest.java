@@ -16,6 +16,11 @@ public class BaseTest {
         ChromeOptions options = new ChromeOptions();
         options.addArguments("--incognito");
 
+        if (System.getenv("CI") != null) {
+            options.addArguments("--headless=new");
+            options.addArguments("--window-size=1920,1080");
+        }
+
         driver = new ChromeDriver(options);
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
         driver.manage().window().maximize();
