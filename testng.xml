@@ -1,0 +1,9 @@
+<suite name="SauceDemo Suite">
+  <test name="All Tests">
+    <classes>
+      <class name="tests.LoginTest"/>
+      <class name="tests.CartTest"/>
+      <class name="tests.CheckoutTest"/>
+    </classes>
+  </test>
+</suite>
